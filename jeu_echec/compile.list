@@ -1,0 +1,7 @@
+./chess/Controleur.java
+
+./chess/metier/Plateau.java
+./chess/metier/Deplacement.java
+./chess/metier/Piece.java
+
+
